@@ -30,7 +30,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		1A6E83CB2D16B6F300B88AB3 /* Exceptions for "LillyPop" folder in "LillyPop" target */ = {
+		1A6E84192D22833D00B88AB3 /* Exceptions for "LillyPop" folder in "LillyPop" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -40,14 +40,6 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		1A6E83A72D16B6F200B88AB3 /* LillyPop */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				1A6E83CB2D16B6F300B88AB3 /* Exceptions for "LillyPop" folder in "LillyPop" target */,
-			);
-			path = LillyPop;
-			sourceTree = "<group>";
-		};
 		1A6E83BC2D16B6F300B88AB3 /* LillyPopTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LillyPopTests;
@@ -56,6 +48,14 @@
 		1A6E83C62D16B6F300B88AB3 /* LillyPopUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LillyPopUITests;
+			sourceTree = "<group>";
+		};
+		1A6E840E2D22833D00B88AB3 /* LillyPop */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1A6E84192D22833D00B88AB3 /* Exceptions for "LillyPop" folder in "LillyPop" target */,
+			);
+			path = LillyPop;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -88,7 +88,7 @@
 		1A6E839C2D16B6F200B88AB3 = {
 			isa = PBXGroup;
 			children = (
-				1A6E83A72D16B6F200B88AB3 /* LillyPop */,
+				1A6E840E2D22833D00B88AB3 /* LillyPop */,
 				1A6E83BC2D16B6F300B88AB3 /* LillyPopTests */,
 				1A6E83C62D16B6F300B88AB3 /* LillyPopUITests */,
 				1A6E83A62D16B6F200B88AB3 /* Products */,
@@ -121,7 +121,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				1A6E83A72D16B6F200B88AB3 /* LillyPop */,
+				1A6E840E2D22833D00B88AB3 /* LillyPop */,
 			);
 			name = LillyPop;
 			packageProductDependencies = (
